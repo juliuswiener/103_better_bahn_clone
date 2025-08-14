@@ -1,0 +1,23 @@
+{
+  "name": "103_better_bahn_clone",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js > server.log 2>&1 & echo $! > server.pid",
+    "stop": "kill $(cat server.pid) && rm server.pid",
+    "logs": "tail -f server.log",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "db-vendo-client": "^6.9.0",
+    "express": "^5.1.0",
+    "pino": "^9.9.0",
+    "yargs": "^18.0.0"
+  }
+}

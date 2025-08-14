@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better Bahn Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Better Bahn Finder</h1>
+            <p>Find cheaper train tickets by checking for split-journey prices.</p>
+        </header>
+        <main>
+            <form id="search-form">
+                <div class="form-row">
+                    <input type="text" id="start-station" placeholder="Start Station (e.g., Berlin Hbf)" required>
+                    <input type="text" id="end-station" placeholder="End Station (e.g., München Hbf)" required>
+                </div>
+                <button type="submit">Search</button>
+            </form>
+            <div id="status-message"></div>
+            <div id="results-container"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
